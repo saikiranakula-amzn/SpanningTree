@@ -1,0 +1,65 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\begin{document}
+
+\title{CS 6795: Cognitive Science - Fall 2026\\Exercise 4}
+
+\author{\IEEEauthorblockN{Sai Kiran Akula}
+\IEEEauthorblockA{sakula40@gatech.edu}}
+
+\maketitle
+
+\section{How Does a Mind Reader Work?}
+
+The way I picture this system is that it takes in raw neural data, fMRI voxel readings or electrode signals, and treats each recording site as one input unit in a connectionist network. The activation pattern across all those units is the system's representation of what the brain is doing at that moment~\cite{huth2016}. These are distributed representations no single unit means giraffe. The meaning is spread across the whole pattern, like how a word embedding spreads meaning across hundreds of dimensions rather than one cell.
+
+Hidden layers compress that raw signal into something more structured. Through backpropagation, the network tunes its weights until the brain activity pattern for thinking about a giraffe consistently maps to giraffe at the output, whether as a word or an image~\cite{rumelhart1986}. The core computation is learning a mapping: neural activation space on one end, mental content on the other.
+
+If we want to improve the system in CRUM terms, the focus should be on representations and processes, not biological realism. Encoding how the neural signal changes over time rather than treating each scan as a frozen snapshot would give richer input representations, since thoughts do not happen all at once. An attention mechanism that weights visual cortex more for imagery and language areas more for inner speech would sharpen the mapping. CRUM does not care if the system resembles a brain. It cares whether the representations capture the right information and the computations do the right thing with it~\cite{thagard2005}.
+
+\section{Does Reading the Brain Explain the Brain?}
+
+It is easy to see why the brain school would be drawn to this system. It operates directly on neural data, not on abstract symbols that some theorist decided were a good approximation. Every voxel or channel map onto a real physical location in the brain~\cite{churchland1989}. That is about as biologically grounded as you can get.
+
+But working with neural data does not automatically give you a brain-level explanation. There is an important distinction between decoding what someone is thinking and explaining how their brain produces that thought. Decoding is a prediction task given this pattern, output that word. Explaining is a mechanistic question, how do synaptic interactions and circuit dynamics generate the pattern in the first place, example: a barometer reliably tells you rain is coming without knowing why low-pressure systems cause precipitation. A mind-reading network could do the same, translate neural patterns into words perfectly while having zero insight into the biological machinery behind those patterns.
+
+I think system can still be CRUM even though it runs on biological data. It uses distributed activation vectors as representations and weight-based transformations as processes. The data comes from a brain, but the explanatory framework is computational through and through. CRUM asks what is represented and how it gets processed. This system answers without needing to be a biological model~\cite{thagard2005}.
+
+\section{The Connectionist's Conundrum}
+
+The strong claim is that brains are connectionist systems, full stop. Neurons connect to each other, activation flows through those connections, information gets stored in connection strengths. That is what an artificial neural network does. If you take this seriously, connectionism is not an analogy. It is a description.
+
+The weak claim says connectionist models are good tools for relating mental states to neural activity, but the brain does not literally operate like a backpropagation-trained network. The model captures useful regularities without committing to how the brain computes.
+
+The strong claim pushes connectionism toward the brain school. The weak claim keeps it inside CRUM. I think the conundrum can be resolved by looking at the level of explanation:
+
+Connectionism fits inside CRUM because it operates at the computational and algorithmic levels~\cite{thagard2005}. It asks what representations the system uses (distributed activation patterns) and what processes transform them (spreading activation, weight adjustment). It abstracts away biological specifics like ion channels, neurotransmitter types, dendritic structure. A connectionist model takes the architectural metaphor from neuroscience but leaves the biology behind.
+
+The brain challenges CRUM because it insists those biological details are the explanation~\cite{churchland1989}. Understanding cognition means understanding which circuits, with their biochemistry, produce a given behavior. A network of connected units processes information is too vague. You need to know which neurons, which connections, which mechanisms.
+
+What it comes down to is a disagreement about what counts as an adequate explanation and the level of analysis. CRUM says that if we get the representations and computations right, we can explain cognition without necessarily modeling its biological implementation. The brain school argues that cognition cannot be fully understood separately from the brain's biological mechanisms. Connectionism fits within CRUM because its models explain cognition through activation patterns and connections, even when they leave out many biological details. Brains may operate in connectionist ways at one level while still requiring biological explanations at another. The disagreement between CRUM and the brain school is not simply about how brains are structured, but about what it takes to explain the mind.
+
+\begin{thebibliography}{4}
+
+\bibitem{huth2016}
+A.~G.~Huth, W.~A.~de~Heer, T.~L.~Griffiths, F.~E.~Theunissen, and J.~L.~Gallant, ``Natural speech reveals the semantic maps that tile human cerebral cortex,'' \textit{Nature}, vol.~532, no.~7600, pp.~453--458, 2016.
+
+\bibitem{rumelhart1986}
+D.~E.~Rumelhart, J.~L.~McClelland, and the PDP Research Group, \textit{Parallel Distributed Processing: Explorations in the Microstructure of Cognition}, vol.~1. Cambridge, MA: MIT Press, 1986.
+
+\bibitem{thagard2005}
+P.~Thagard, \textit{Mind: Introduction to Cognitive Science}, 2nd~ed. Cambridge, MA: MIT Press, 2005.
+
+\bibitem{churchland1989}
+P.~S.~Churchland, \textit{Neurophilosophy: Toward a Unified Science of the Mind-Brain}. Cambridge, MA: MIT Press, 1989.
+
+\end{thebibliography}
+
+\end{document}
